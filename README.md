@@ -11,9 +11,8 @@ VS Code, Git/GitHub e GitHub Pages
 
 ## Projetos
 - [Meu portfólio](https://jessmariart-star.github.io/portifolio/)
+- [Formulário de inscrição (Desafio 2, em dupla)](https://github.com/monica07pereiracosta-crypto/desafio-2-formulario)
 - [Componentes eletrônicos](https://jessmariart-star.github.io/eletronica.componentes/)
 - [GamerTeam Manager](https://jessmariart-star.github.io/gamerteam-manager/)
 - [Herói das Chamas](https://jessmariart-star.github.io/casa-virtual/)
 
-## Contato
-- [LinkedIn](COLE-SEU-LINK-AQUI)
