@@ -1,14 +1,19 @@
-# Oi, eu sou a Jess! 👋
+# Oi, eu sou a Jessica Moreira! 👋
 
-Estudante de desenvolvimento front-end no Programa Trilhas.
+Desenvolvedora front-end em formação no Programa Trilhas.
 Estou aprendendo a criar páginas e aplicações web, e quero trabalhar na área.
 
 ## Tecnologias
-HTML, CSS e JavaScript
+HTML5, CSS3 e JavaScript
+
+## Ferramentas
+VS Code, Git/GitHub e GitHub Pages
 
 ## Projetos
-- [GamerTeam Manager](https://jessmariart-star.github.io/gamerteam-manager/): gerenciamento de uma equipe gamer
-- [Herói das Chamas](https://jessmariart-star.github.io/casa-virtual/): mini jogo feito em HTML
+- [Meu portfólio](https://jessmariart-star.github.io/portifolio/)
+- [Componentes eletrônicos](https://jessmariart-star.github.io/eletronica.componentes/)
+- [GamerTeam Manager](https://jessmariart-star.github.io/gamerteam-manager/)
+- [Herói das Chamas](https://jessmariart-star.github.io/casa-virtual/)
 
 ## Contato
-- [Meu portfólio](https://github.com/jessmariart-star/portifolio)
+- [LinkedIn](COLE-SEU-LINK-AQUI)
