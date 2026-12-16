@@ -1,16 +1,14 @@
-## Hi there 👋
+# Oi, eu sou a Jess! 👋
 
-<!--
-**jessmariart-star/jessmariart-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de desenvolvimento front-end no Programa Trilhas.
+Estou aprendendo a criar páginas e aplicações web, e quero trabalhar na área.
 
-Here are some ideas to get you started:
+## Tecnologias
+HTML, CSS e JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+- [GamerTeam Manager](https://jessmariart-star.github.io/gamerteam-manager/): gerenciamento de uma equipe gamer
+- [Herói das Chamas](https://jessmariart-star.github.io/casa-virtual/): mini jogo feito em HTML
+
+## Contato
+- [Meu portfólio](https://github.com/jessmariart-star/portifolio)
