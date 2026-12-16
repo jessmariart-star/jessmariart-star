@@ -16,3 +16,5 @@ VS Code, Git/GitHub e GitHub Pages
 - [GamerTeam Manager](https://jessmariart-star.github.io/gamerteam-manager/)
 - [Herói das Chamas](https://jessmariart-star.github.io/casa-virtual/)
 
+## Contato
+- [LinkedIn](https://www.linkedin.com/in/jessica-martins-379a77230)
