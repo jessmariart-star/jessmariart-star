@@ -3,6 +3,12 @@
 Desenvolvedora front-end em formação no Programa Trilhas.
 Estou aprendendo a criar páginas e aplicações web, e quero trabalhar na área.
 
+## Minha trajetória
+Sou técnica em Eletroeletrônica e estudante de Ciência e Tecnologia (BICT)
+na UFMA. Atuo como monitora de Circuitos Digitais, Eletrônica Aplicada e
+Banco de Dados. No Programa Trilhas, estou aprendendo front-end para unir
+hardware e software nos meus projetos, especialmente em automação e robótica.
+
 ## Tecnologias
 HTML5, CSS3 e JavaScript
 
